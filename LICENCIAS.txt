@@ -1,0 +1,70 @@
+SHIFU: ROAD TO LAMBO
+(c) 2026 Ulises González. El código propio y los textos del juego tienen todos los derechos reservados:
+no se permite copiarlos, modificarlos ni volver a publicarlos sin permiso por escrito.
+Esto no cambia las licencias de los recursos de terceros que siguen, que conservan sus autores y condiciones.
+
+RECURSOS DE TERCEROS
+
+Foto de Adriano Zendejas (dedicatoria y creditos): fotograma recortado de
+  "El maestro SHIFU & Escorpion Dorado #AlVolante", canal PelucheEn ElEstuche, CC BY 3.0.
+  https://www.youtube.com/watch?v=iIL4zXjB3oc  (licencia mostrada por YouTube, revisada el 28-dic-2026)
+  La licencia cubre la imagen; no significa que Adriano ni el canal respalden el juego.
+
+Modelos 3D, cielos HDR y materiales: tevy.dev, dominio publico (CC0 1.0). Incluye las dos motos y la patrulla.
+
+"Car Concept" (el RAYO HYPERCAR): Eric Chadwick, Darmstadt Graphics Group GmbH, 2024, CC BY 4.0.
+  https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+  Cambios: malla simplificada, texturas reducidas, pintura recoloreada, ruedas delanteras enderezadas y llantas sin letras.
+  Logos de Khronos y 3D Commerce: (c) Khronos Group.
+
+"Fictional supercar - V12 Goblin": ollitei, Sketchfab, CC BY 4.0.
+  https://sketchfab.com/3d-models/none-0a20e49ad5774d778567cb5c3f345786
+"Gourami - Luxury Saloon": Fishboe, Sketchfab, CC BY 4.0.
+  https://sketchfab.com/3d-models/none-bf29aca039c447ab913608e3f6818875
+  Licencia de ambos: https://creativecommons.org/licenses/by/4.0/  Copias obtenidas de Objaverse (Allen AI).
+  Cambios: piezas separadas, materiales nuevos, malla lejana simplificada, sin piso, letreros ni placas.
+
+Sonidos (OpenGameArt.org)
+  Motor: "Racing car engine sound loops", domasx2, CC0.
+  Rechinido de llantas: audible-edge (Tom Haigh), CC BY 3.0.
+  Choques, lluvia, trueno, publico, olas, arranque y viento: CC0.
+
+Three.js: licencia MIT, (c) three.js authors.
+
+Musica (OpenGameArt.org), dominio publico CC0:
+  "Fever Stadium" y "Fever Stadium Climax": MintoDog. https://opengameart.org/content/fever-stadium
+  "Technomania101": Fupi. https://opengameart.org/content/technomania101-2000s-europop-electronic-dance-music
+
+Piloto y animaciones: Microsoft Rocketbox Avatar Library, licencia MIT.
+  https://github.com/microsoft/Microsoft-Rocketbox
+  Cambios: cuerpo y cabeza combinados, traje, gorra y barba repintados, malla y texturas reducidas.
+  Es un personaje inspirado en Adriano Zendejas, no una copia de su cara.
+
+  Copyright (c) 2020 Microsoft
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+  associated documentation files (the "Software"), to deal in the Software without restriction,
+  including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+  and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or substantial
+  portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+  LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+  NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+  WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Casco: "Elementza Bike Helmet": BaseOptimal, Sketchfab, CC BY 4.0.
+  https://sketchfab.com/3d-models/none-02cc6c3b10d14048b06a518bb6870c40
+  Licencia: https://creativecommons.org/licenses/by/4.0/  Copia obtenida de Objaverse (Allen AI).
+  Cambios: malla reducida, sin forro interior, pintura nueva.
+
+Cielos fotograficos: Poly Haven, CC0. https://polyhaven.com/hdris
+
+Foto del avatar en carrera (avatar.jpg): recorte de la misma foto CC BY 3.0 de la dedicatoria.
+  Fuente y licencia: ver arriba.
+
+Historia: tributo de fans. Los dialogos, los personajes y las carreras son inventados.
